@@ -32,6 +32,17 @@ export const mlApps: MLApp[] = [
     color: "green",
     isStreamlit: false,
   },
+  {
+    id: "earthminds-oracle",
+    title: "Oracle",
+    description:
+      "Multi-LLM reasoning system delivering deep business insights, predictive analytics, and actionable intelligence",
+    url: "https://biplatform.earthminds.ai/",
+    category: ["Predictive Analytics"],
+    icon: "🔮",
+    color: "indigo",
+    isStreamlit: false,
+  },
 ];
 
 export const categories = [
