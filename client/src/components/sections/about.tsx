@@ -1,17 +1,9 @@
 export default function About({ isHome = false }) {
   const teamMembers = [
     {
-      id: 1,
-      name: "Aswini Kumar Swain",
-      role: "CEO, Co Founder",
-      imageUrl: "/team/aswini_swain.jpeg",
-      linkedinURL: "https://www.linkedin.com/in/aswini09/",
-      email: "aswini@earthminds.ai",
-    },
-    {
       id: 2,
       name: "Himansu Sekhar Pradhan",
-      role: "Co Founder",
+      role: "Founder",
       imageUrl: "/team/himanshu_pradhan.jpeg",
       linkedinURL: "https://www.linkedin.com/in/himansu-pradhan-6b151472/",
       email: "himansupradhan@earthminds.ai",
